@@ -1,4 +1,5 @@
 
+
 package com.spendsmart.spendsmart.config;
 
 import com.spendsmart.spendsmart.security.JwtAuthenticationFilter;
@@ -42,7 +43,10 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-            Arrays.asList("http://localhost:5173")
+            Arrays.asList(
+                "http://localhost:5173",
+                "https://spend-smart-frontend-165a64pvv-nans16.vercel.app"
+            )
         );
 
         configuration.setAllowedMethods(
